@@ -1,7 +1,7 @@
 
 import express from 'express';
 import dbConnection from './dbConnection.js';
-import routes from './routes.js';
+import routes from './route.js';
 import cors from 'cors';
 import multer from 'multer';
 
